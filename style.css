@@ -1,0 +1,43 @@
+/* body background*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    background-color: aqua;
+    /* background: #fff url("image.png") no-repeat center center/cover; */
+}
+
+*{
+    margin: 50px;
+}
+
+.nav{
+    display: flex;
+    flex-direction: row;
+}
+
+h2{
+    color: blanchedalmond;
+}
+
+#mainheadder{
+    font-family: "Roboto", sans-serif;
+    padding: 20px;
+    background: linear-gradient(90deg, #f4f4f4 0%, #232323 50%, #ffa2a2 100%);
+    color: black;
+}
+
+.card{
+    text-decoration: underline;
+}
+
+h3, p{
+    color: azure;
+}
+
+@media (max-width:768px){
+    .nav{
+        flex-direction: column;
+    }
+}
